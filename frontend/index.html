@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Forest Monitoring Dashboard</title>
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>🌳 Forest Monitoring Dashboard</h1>
+
+<div class="card">
+<h2>Region</h2>
+<p id="region"></p>
+</div>
+
+<div class="card">
+<h2>Forest Condition</h2>
+<p id="condition"></p>
+</div>
+
+<div class="card">
+<h2>Forest Loss</h2>
+<p id="loss"></p>
+</div>
+
+<div class="card">
+<h2>Degradation Rate</h2>
+<p id="rate"></p>
+</div>
+
+<div class="card">
+<h2>Status</h2>
+<p id="status"></p>
+</div>
+
+<h2>Forest Degradation Trend</h2>
+<canvas id="forestChart" width="400" height="200"></canvas>
+
+<h2>Forest Monitoring Map</h2>
+<iframe src="map.html" width="100%" height="500" style="border:none;"></iframe>
+
+<script src="script.js"></script>
+
+</body>
+</html>
